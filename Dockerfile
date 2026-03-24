@@ -8,9 +8,8 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -o /unifi-adguard-sync .
 
 # ────────────────────────────────────────────────────────────────────────────
-FROM scratch
+FROM alpine:3.21
 
-COPY --from=builder /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
 COPY --from=builder /unifi-adguard-sync /unifi-adguard-sync
 
 ENTRYPOINT ["/unifi-adguard-sync"]

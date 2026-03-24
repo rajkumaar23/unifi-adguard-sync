@@ -50,9 +50,10 @@ services:
 
   unifi-adguard-sync:
     image: ghcr.io/rajkumaar23/unifi-adguard-sync:latest
+    command: sleep infinity
     env_file: .env
     labels:
       ofelia.enabled: "true"
-      ofelia.job-run.sync.schedule: "@every 5m"
-      ofelia.job-run.sync.command: "/unifi-adguard-sync"
+      ofelia.job-exec.sync.schedule: "@every 5m"
+      ofelia.job-exec.sync.command: "/unifi-adguard-sync"
 ```
