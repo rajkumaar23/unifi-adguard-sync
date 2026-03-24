@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="210" viewBox="0 0 660 210" font-family="system-ui, -apple-system, sans-serif">
+
+  <!-- background -->
+  <rect width="660" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ── Boxes ── -->
+
+  <!-- UniFi -->
+  <rect x="30" y="65" width="130" height="72" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="95" y="94" text-anchor="middle" fill="#1d4ed8" font-size="14" font-weight="600">UniFi</text>
+  <text x="95" y="114" text-anchor="middle" fill="#3b82f6" font-size="12">Dream Router</text>
+
+  <!-- unifi-adguard-sync -->
+  <rect x="245" y="55" width="170" height="92" rx="8" fill="#faf5ff" stroke="#9333ea" stroke-width="2"/>
+  <text x="330" y="84" text-anchor="middle" fill="#7e22ce" font-size="13" font-weight="600">unifi-adguard-sync</text>
+  <text x="330" y="104" text-anchor="middle" fill="#9333ea" font-size="11">fetch → compare → push</text>
+  <text x="330" y="122" text-anchor="middle" fill="#a855f7" font-size="11">Go binary</text>
+
+  <!-- AdGuard Home -->
+  <rect x="500" y="65" width="130" height="72" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+  <text x="565" y="94" text-anchor="middle" fill="#15803d" font-size="14" font-weight="600">AdGuard</text>
+  <text x="565" y="114" text-anchor="middle" fill="#22c55e" font-size="12">Home</text>
+
+  <!-- Ofelia -->
+  <rect x="270" y="168" width="120" height="30" rx="6" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/>
+  <text x="330" y="188" text-anchor="middle" fill="#c2410c" font-size="12" font-weight="600">Ofelia (cron)</text>
+
+  <!-- ── Arrows ── -->
+
+  <defs>
+    <marker id="ab" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="ag" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#22c55e"/>
+    </marker>
+    <marker id="ao" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0,8 3,0 6" fill="#f97316"/>
+    </marker>
+  </defs>
+
+  <!-- UniFi → sync -->
+  <line x1="161" y1="101" x2="243" y2="101" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#ab)"/>
+  <text x="202" y="94" text-anchor="middle" fill="#3b82f6" font-size="10">fetch clients</text>
+
+  <!-- sync → AdGuard -->
+  <line x1="417" y1="101" x2="498" y2="101" stroke="#22c55e" stroke-width="1.5" marker-end="url(#ag)"/>
+  <text x="458" y="94" text-anchor="middle" fill="#22c55e" font-size="10">add / update</text>
+
+  <!-- Ofelia → sync -->
+  <line x1="330" y1="167" x2="330" y2="149" stroke="#f97316" stroke-width="1.5" marker-end="url(#ao)"/>
+  <text x="349" y="161" text-anchor="start" fill="#f97316" font-size="10">triggers</text>
+
+</svg>
