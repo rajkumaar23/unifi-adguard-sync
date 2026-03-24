@@ -1,4 +1,4 @@
-# unifi-adguard-sync
+# UniFi AdGuard Sync
 
 Syncs active clients from a UniFi controller (UDR / UDM / UDM-Pro) into AdGuard Home so per-client DNS filtering rules stay up to date automatically.
 
@@ -34,11 +34,7 @@ Copy `.env.example` to `.env` and fill in your values.
 
 ## Docker + Ofelia
 
-Build the image:
-
-```sh
-docker build -t unifi-adguard-sync .
-```
+The image is published to GHCR on every push to `main` and on version tags.
 
 Schedule with [Ofelia](https://github.com/mcuadros/ofelia):
 
@@ -53,7 +49,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 
   unifi-adguard-sync:
-    image: unifi-adguard-sync
+    image: ghcr.io/rajkumaar23/unifi-adguard-sync:latest
     env_file: .env
     labels:
       ofelia.enabled: "true"
