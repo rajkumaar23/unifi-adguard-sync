@@ -12,4 +12,4 @@ FROM alpine:3.21
 
 COPY --from=builder /unifi-adguard-sync /unifi-adguard-sync
 
-CMD ["/bin/sh", "-c", "sleep infinity"]
+ENTRYPOINT ["/unifi-adguard-sync"]

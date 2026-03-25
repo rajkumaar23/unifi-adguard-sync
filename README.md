@@ -50,7 +50,7 @@ services:
 
   unifi-adguard-sync:
     image: ghcr.io/rajkumaar23/unifi-adguard-sync:latest
-    command: sleep infinity
+    entrypoint: ["/bin/sh", "-c", "sleep infinity"]
     env_file: .env
     labels:
       ofelia.enabled: "true"
